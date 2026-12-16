@@ -1,0 +1,27 @@
+name: snippets
+
+# Compiles every code example against the latest packages. The weekly run is
+# what catches examples that a new package release has made outdated.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: erlef/setup-beam@v1
+        with:
+          otp-version: "29"
+          gleam-version: "latest"
+          rebar3-version: "3"
+          elixir-version: "1"
+      - run: python3 scripts/check_snippets.py

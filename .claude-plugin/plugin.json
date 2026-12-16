@@ -1,0 +1,22 @@
+{
+  "name": "gleam",
+  "version": "2.0.0",
+  "description": "Keeps Claude's Gleam knowledge current: what changed in the language and its main packages, how to look up real APIs, and the Gleam language server",
+  "author": {
+    "name": "Nathan Hüsken"
+  },
+  "homepage": "https://github.com/RudolfVonKrugstein/claude-gleam",
+  "repository": "https://github.com/RudolfVonKrugstein/claude-gleam",
+  "license": "MIT",
+  "keywords": [
+    "gleam",
+    "functional-programming",
+    "beam",
+    "erlang",
+    "otp",
+    "type-safety",
+    "web-development",
+    "lustre",
+    "wisp"
+  ]
+}

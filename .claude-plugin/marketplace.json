@@ -1,0 +1,45 @@
+{
+  "name": "gleam",
+  "owner": {
+    "name": "Nathan Hüsken"
+  },
+  "metadata": {
+    "description": "Keeps Claude's Gleam knowledge current: what changed in the language and its main packages, how to look up real APIs, and the Gleam language server",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "gleam",
+      "source": "./",
+      "description": "Keeps Claude's Gleam knowledge current: what changed in the language and its main packages, how to look up real APIs, and the Gleam language server",
+      "version": "2.0.0",
+      "author": {
+        "name": "Nathan Hüsken"
+      },
+      "homepage": "https://github.com/RudolfVonKrugstein/claude-gleam",
+      "repository": "https://github.com/RudolfVonKrugstein/claude-gleam",
+      "license": "MIT",
+      "keywords": [
+        "gleam",
+        "web",
+        "otp",
+        "testing",
+        "deployment",
+        "lustre",
+        "wisp",
+        "beam",
+        "erlang"
+      ],
+      "category": "language-support",
+      "tags": [
+        "gleam",
+        "functional-programming",
+        "web-development",
+        "backend",
+        "frontend",
+        "testing",
+        "deployment"
+      ]
+    }
+  ]
+}
